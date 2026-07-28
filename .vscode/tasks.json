@@ -9,7 +9,23 @@
         "cwd": "${workspaceFolder}/src"
       },
       "isBackground": true,
-      "problemMatcher": "$esbuild-watch",
+      "problemMatcher": {
+        "owner": "esbuild",
+        "source": "esbuild",
+        "fileLocation": ["relative", "${workspaceFolder}/src"],
+        "pattern": {
+          "regexp": "^\\s*(.+):(\\d+):(\\d+):$",
+          "file": 1,
+          "line": 2,
+          "column": 3,
+          "message": 0
+        },
+        "background": {
+          "activeOnStart": true,
+          "beginsPattern": "^\\[esbuild\\] watching for changes…$",
+          "endsPattern": "^\\[watch\\] build finished, watching for changes\\.\\.\\.$"
+        }
+      },
       "presentation": {
         "reveal": "never"
       },
@@ -48,4 +64,3 @@
     }
   ]
 }
-
