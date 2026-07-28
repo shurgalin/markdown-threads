@@ -6,6 +6,7 @@
 
 - **Open and Resolved comment states** — Any reviewer can resolve a thread or reopen it later. Resolved threads retain their history, record who resolved them and when, and no longer accept replies until reopened.
 - **Explicit status badges and counts** — Comment cards now show SVG-backed Open/Resolved badges, while the sidebar header shows separate open and resolved totals.
+- **Built-in Markdown outline** — The sticky preview header shows the current section and opens a nested heading list for one-click document navigation.
 
 ### Changed
 

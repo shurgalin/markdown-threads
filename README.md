@@ -9,6 +9,7 @@ Inline review comments on markdown files in VS Code, stored in Git alongside you
 - **Threaded comments** anchored to highlighted text — reply, edit, delete, resolve, and reopen.
 - **Independent status badges** distinguish discussion lifecycle (**Open / Resolved**) from anchor health (**Text changed**).
 - **Smart anchoring** survives edits via surrounding-context matching and flags comments whose highlighted text can no longer be found.
+- **Built-in document outline** keeps the current Markdown section visible and provides one-click navigation across nested headings.
 - **Side-by-side preview** with rendered markdown (incl. Mermaid), a comment sidebar, and open/resolved counts.
 - **`.comments.json` sidecar** stored next to each doc — fully version-controlled, travels with branches and merges.
 - **Activity Bar sidebar** lists all workspace markdown files with comment counts and a folder filter.
